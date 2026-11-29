@@ -15,7 +15,7 @@ body {
     
 }
 .tytf{ 
-    height: 500px;
+    height: 550px;
   background-color: #917d7d5e;
         object-fit: cover;   
         border: 3px solid #ffffff;
@@ -29,7 +29,7 @@ img{
 h1{
         font-family: inherit;
         color: rgb(26, 8, 8);
-        font-weight: 475;
+        font-weight: 500;
 }
 h2{
         font-family: inherit;
